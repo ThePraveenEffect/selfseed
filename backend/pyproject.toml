@@ -1,0 +1,19 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.5",
+    "asyncpg>=0.31.0",
+    "fastapi[standard]>=0.139.2",
+    "mediapipe>=0.10.35",
+    "numpy>=2.5.1",
+    "openai>=2.46.0",
+    "opencv-python>=5.0.0.93",
+    "psycopg[binary]>=3.3.4",
+    "python-multipart>=0.0.32",
+    "sqlalchemy>=2.0.51",
+    "uvicorn>=0.51.0",
+]

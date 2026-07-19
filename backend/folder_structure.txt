@@ -1,0 +1,264 @@
+.
+├── alembic
+│   ├── env.py
+│   ├── __pycache__
+│   │   └── env.cpython-314.pyc
+│   ├── README
+│   ├── script.py.mako
+│   └── versions
+│       ├── 50cba410769b_fix_learning_relationships.py
+│       ├── acf59f229cdc_initial.py
+│       └── __pycache__
+│           ├── 50cba410769b_fix_learning_relationships.cpython-314.pyc
+│           └── acf59f229cdc_initial.cpython-314.pyc
+├── alembic.ini
+├── app
+│   ├── api
+│   │   ├── deps.py
+│   │   ├── __pycache__
+│   │   │   └── deps.cpython-314.pyc
+│   │   ├── v1
+│   │   │   ├── api.py
+│   │   │   ├── endpoints
+│   │   │   │   ├── ai.py
+│   │   │   │   ├── analytics.py
+│   │   │   │   ├── auth.py
+│   │   │   │   ├── db.py
+│   │   │   │   ├── goals.py
+│   │   │   │   ├── habits.py
+│   │   │   │   ├── home.py
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── journal.py
+│   │   │   │   ├── notifications.py
+│   │   │   │   ├── profile.py
+│   │   │   │   ├── __pycache__
+│   │   │   │   │   ├── db.cpython-314.pyc
+│   │   │   │   │   ├── goals.cpython-314.pyc
+│   │   │   │   │   ├── habits.cpython-314.pyc
+│   │   │   │   │   ├── __init__.cpython-314.pyc
+│   │   │   │   │   └── session.cpython-314.pyc
+│   │   │   │   ├── session.py
+│   │   │   │   ├── users.py
+│   │   │   │   └── workouts.py
+│   │   │   ├── __init__.py
+│   │   │   └── __pycache__
+│   │   │       ├── api.cpython-314.pyc
+│   │   │       └── __init__.cpython-314.pyc
+│   │   └── v2
+│   ├── core
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── config.cpython-314.pyc
+│   │   │   ├── database.cpython-314.pyc
+│   │   │   └── __init__.cpython-314.pyc
+│   │   └── security.py
+│   ├── __init__.py
+│   ├── main.py
+│   ├── models
+│   │   ├── ai
+│   │   │   ├── ai.py
+│   │   │   └── __pycache__
+│   │   │       └── ai.cpython-314.pyc
+│   │   ├── base.py
+│   │   ├── checkins
+│   │   │   ├── daily_checkin.py
+│   │   │   └── __pycache__
+│   │   │       └── daily_checkin.cpython-314.pyc
+│   │   ├── enums.py
+│   │   ├── fitness
+│   │   │   ├── exercise.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── exercise.cpython-314.pyc
+│   │   │   │   ├── workout.cpython-314.pyc
+│   │   │   │   ├── workout_exercise.cpython-314.pyc
+│   │   │   │   ├── workout_exercise_log.cpython-314.pyc
+│   │   │   │   └── workout_session.cpython-314.pyc
+│   │   │   ├── workout_exercise_log.py
+│   │   │   ├── workout_exercise.py
+│   │   │   ├── workout.py
+│   │   │   └── workout_session.py
+│   │   ├── goals
+│   │   │   ├── goal.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── goal.cpython-314.pyc
+│   │   │   │   ├── roadmap.cpython-314.pyc
+│   │   │   │   └── roadmap_step.cpython-314.pyc
+│   │   │   ├── roadmap.py
+│   │   │   └── roadmap_step.py
+│   │   ├── habits
+│   │   │   ├── habit_log.py
+│   │   │   ├── habit.py
+│   │   │   └── __pycache__
+│   │   │       ├── habit.cpython-314.pyc
+│   │   │       └── habit_log.cpython-314.pyc
+│   │   ├── identity
+│   │   │   ├── __pycache__
+│   │   │   │   └── user.cpython-314.pyc
+│   │   │   └── user.py
+│   │   ├── __init__.py
+│   │   ├── journal
+│   │   │   ├── journal.py
+│   │   │   └── __pycache__
+│   │   │       └── journal.cpython-314.pyc
+│   │   ├── learning
+│   │   │   ├── learning_path.py
+│   │   │   ├── learning_session.py
+│   │   │   ├── learning_topic.py
+│   │   │   └── __pycache__
+│   │   │       ├── learning_path.cpython-314.pyc
+│   │   │       ├── learning_session.cpython-314.pyc
+│   │   │       └── learning_topic.cpython-314.pyc
+│   │   ├── notifications
+│   │   │   ├── notification.py
+│   │   │   └── __pycache__
+│   │   │       └── notification.cpython-314.pyc
+│   │   ├── progress
+│   │   │   ├── achievement.py
+│   │   │   ├── life_score_history.py
+│   │   │   ├── __pycache__
+│   │   │   │   ├── achievement.cpython-314.pyc
+│   │   │   │   ├── life_score_history.cpython-314.pyc
+│   │   │   │   ├── user_achievement.cpython-314.pyc
+│   │   │   │   └── xp_transaction.cpython-314.pyc
+│   │   │   ├── user_achievement.py
+│   │   │   └── xp_transaction.py
+│   │   ├── __pycache__
+│   │   │   ├── base.cpython-314.pyc
+│   │   │   ├── enums.cpython-314.pyc
+│   │   │   └── __init__.cpython-314.pyc
+│   │   └── tasks
+│   │       ├── __pycache__
+│   │       │   └── task.cpython-314.pyc
+│   │       └── task.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-314.pyc
+│   │   └── main.cpython-314.pyc
+│   ├── repositories
+│   │   ├── ai_repository.py
+│   │   ├── base.py
+│   │   ├── goal_repository.py
+│   │   ├── habit_repository.py
+│   │   ├── __init__.py
+│   │   ├── journal_repository.py
+│   │   ├── learning_repository.py
+│   │   ├── notification_repository.py
+│   │   ├── progress_repository.py
+│   │   ├── __pycache__
+│   │   │   ├── ai_repository.cpython-314.pyc
+│   │   │   ├── base.cpython-314.pyc
+│   │   │   ├── goal_repository.cpython-314.pyc
+│   │   │   ├── habit_repository.cpython-314.pyc
+│   │   │   ├── __init__.cpython-314.pyc
+│   │   │   ├── journal_repository.cpython-314.pyc
+│   │   │   ├── learning_repository.cpython-314.pyc
+│   │   │   ├── notification_repository.cpython-314.pyc
+│   │   │   ├── progress_repository.cpython-314.pyc
+│   │   │   ├── roadmap_repository.cpython-314.pyc
+│   │   │   ├── task_repository.cpython-314.pyc
+│   │   │   ├── user_repository.cpython-314.pyc
+│   │   │   └── workout_repository.cpython-314.pyc
+│   │   ├── roadmap_repository.py
+│   │   ├── task_repository.py
+│   │   ├── user_repository.py
+│   │   └── workout_repository.py
+│   ├── schemas
+│   │   ├── ai.py
+│   │   ├── auth.py
+│   │   ├── common.py
+│   │   ├── daily_checkin.py
+│   │   ├── dashboard.py
+│   │   ├── exercise.py
+│   │   ├── goal.py
+│   │   ├── habit_log.py
+│   │   ├── habit.py
+│   │   ├── __init__.py
+│   │   ├── journal.py
+│   │   ├── learning.py
+│   │   ├── notification.py
+│   │   ├── progress.py
+│   │   ├── __pycache__
+│   │   │   ├── ai.cpython-314.pyc
+│   │   │   ├── auth.cpython-314.pyc
+│   │   │   ├── common.cpython-314.pyc
+│   │   │   ├── daily_checkin.cpython-314.pyc
+│   │   │   ├── dashboard.cpython-314.pyc
+│   │   │   ├── exercise.cpython-314.pyc
+│   │   │   ├── goal.cpython-314.pyc
+│   │   │   ├── habit.cpython-314.pyc
+│   │   │   ├── habit_log.cpython-314.pyc
+│   │   │   ├── __init__.cpython-314.pyc
+│   │   │   ├── journal.cpython-314.pyc
+│   │   │   ├── learning.cpython-314.pyc
+│   │   │   ├── notification.cpython-314.pyc
+│   │   │   ├── progress.cpython-314.pyc
+│   │   │   ├── roadmap.cpython-314.pyc
+│   │   │   ├── roadmap_step.cpython-314.pyc
+│   │   │   ├── task.cpython-314.pyc
+│   │   │   ├── user.cpython-314.pyc
+│   │   │   ├── workout.cpython-314.pyc
+│   │   │   ├── workout_exercise.cpython-314.pyc
+│   │   │   ├── workout_exercise_log.cpython-314.pyc
+│   │   │   └── workout_session.cpython-314.pyc
+│   │   ├── roadmap.py
+│   │   ├── roadmap_step.py
+│   │   ├── task.py
+│   │   ├── user.py
+│   │   ├── workout_exercise_log.py
+│   │   ├── workout_exercise.py
+│   │   ├── workout.py
+│   │   └── workout_session.py
+│   └── services
+│       ├── ai_service.py
+│       ├── base.py
+│       ├── goal_service.py
+│       ├── habit_service.py
+│       ├── __init__.py
+│       ├── journal_service.py
+│       ├── learning_service.py
+│       ├── notification_service.py
+│       ├── progress_service.py
+│       ├── __pycache__
+│       │   ├── ai_service.cpython-314.pyc
+│       │   ├── base.cpython-314.pyc
+│       │   ├── goal_service.cpython-314.pyc
+│       │   ├── habit_service.cpython-314.pyc
+│       │   ├── __init__.cpython-314.pyc
+│       │   ├── journal_service.cpython-314.pyc
+│       │   ├── learning_service.cpython-314.pyc
+│       │   ├── notification_service.cpython-314.pyc
+│       │   ├── progress_service.cpython-314.pyc
+│       │   ├── roadmap_service.cpython-314.pyc
+│       │   ├── session.cpython-314.pyc
+│       │   ├── task_service.cpython-314.pyc
+│       │   ├── user_service.cpython-314.pyc
+│       │   └── workout_service.cpython-314.pyc
+│       ├── roadmap_service.py
+│       ├── session.py
+│       ├── task_service.py
+│       ├── user_service.py
+│       └── workout_service.py
+├── docs
+│   ├── hld.md
+│   ├── lld
+│   │   ├── 01_product_structure.md
+│   │   ├── 02_database_design.md
+│   │   ├── 03_backend_architecture.md
+│   │   ├── 04_Ai_architecture.md
+│   │   ├── 05_react_native_mobile.md
+│   │   ├── 06_api_design.md
+│   │   ├── 07_feature_engineering_design.md
+│   │   ├── 08_Ai_prompt_library.md
+│   │   ├── 09_system_design_infra.md
+│   │   ├── 10_engineering_execution.md
+│   │   └── tableofcontent.md
+│   └── prd.md
+├── folder_structure.txt
+├── models_structure.txt
+├── pyproject.toml
+├── README.md
+├── tests
+└── uv.lock
+
+49 directories, 213 files

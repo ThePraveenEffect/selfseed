@@ -1,0 +1,39 @@
+/home/codeveen/Work/Product/selfseed/backend/app/models
+├── ai
+│   └── ai.py
+├── base.py
+├── daily_checkin.py
+├── enums.py
+├── fitness
+│   ├── exercise.py
+│   ├── workout_exercise_log.py
+│   ├── workout_exercise.py
+│   ├── workout.py
+│   └── workout_session.py
+├── goals
+│   ├── goal.py
+│   ├── roadmap.py
+│   └── roadmap_step.py
+├── habits
+│   ├── habit_log.py
+│   └── habit.py
+├── identity
+│   ├── __pycache__
+│   └── user.py
+├── __init__.py
+├── journal
+│   └── journal.py
+├── learning
+│   ├── learning_path.py
+│   ├── learning_session.py
+│   └── learning_topic.py
+├── notification.py
+├── progress
+│   ├── achievement.py
+│   ├── life_score_history.py
+│   ├── user_achievement.py
+│   └── xp_transaction.py
+├── __pycache__
+└── task.py
+
+11 directories, 26 files
